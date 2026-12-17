@@ -1,6 +1,13 @@
 # DAILY SKILLS
 
 Phrase choc : ...
+   Entrain de chercher pendant des heures pour trouver une simple solution?
+   Ou vous etes dans une situation urgente sans les avoir les moyens nécessaires?
+   Appeler quelqu un qui sait comment faire gratuitement et avec amour!
+   Une Application ou vous pourrez aidez les gens et qui en retour pourrait vous aide aussi!
+   Vrai Connexion Humaines! Partage De Connaissances!
+   Bienvenue Dans DailySkillsOnline D.S.O
+
 
 - Type de projet : logiciel ou application web
 - Auteur : ... Omar Sbai Idrissi
@@ -16,20 +23,20 @@ Ce qui est important pour ce public : ... Résoudre leur problème aussi vite qu
 ### La concurrence
 
 | Application concurrente | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|---|---|---|---| UDEMY |
-| ... | ... | ... | ... | SKILLSHARE |
-| ... | ... | ... | ... | MASTERCLASS |
+|---|---|---|---| Youtube | Reponse Non Immédiate | Réponse Immédiate
+| ... | ... | ... | ... | Tiktok | Trop Superficiel | Connexion Humaine + Apporte Valeurs
+| ... | ... | ... | ... | Fiverr | Sur Rendez-Vous + Coûte Argent | Gratuit et Immédiat
 
 ## 2. Le concept
 
 - Description : ... Un problème = appelle quelqu un de professionnelle, besoin de connaissance = appelle quelqu un, opensource/free, permet aux gens de se connecter un maximum
-- Proposition de valeur (pourquoi mieux que la façon de faire actuelle) : ...
+- Proposition de valeur (pourquoi mieux que la façon de faire actuelle) : ... Plein de problèmes, manque de temps, manque d'argents ect..
 - Fonctionnalités principales (au moins 3) : 
-    - ...
-    - ...
-    - ...
+    - ... Réponse Immédiate
+    - ... Shorts/Reels sur tout ce qui est utile, même tâche simple
+    - ... Connexion Humaines
 - Fonctionnalités secondaires (au moins 1) : 
-    - ...
+    - ... Profils, peut regarder les autres skills des autres personnes et ce qu'ils ont publiés online
 
 ### Les éléments importants appliqués au projet
 
@@ -50,16 +57,20 @@ Ce qui est important pour ce public : ... Résoudre leur problème aussi vite qu
 ### En quoi le concept répond aux attentes du public
 
 ...
+- Gagne Du Temps
+- Gagne De L'argent
+- Gagne des amis
+- Gagne des Connaissances
 
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses) : ... (titres), ... (texte)
-    - Quel est le lien avec le projet? ...
-- Ton et ambiance : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ... Orange, Blanc
+    - Quel est le lien avec le projet? ... Chaleureux et clairs
+- Typographies (au moins 2 graisses) : ... (titres), ... (texte) Arial + Impact
+    - Quel est le lien avec le projet? ... Asset facile à lire et directe au point
+- Ton et ambiance : ... Chaleureux, minimaliste, facile à naviguer
 
 ## 4. La maquette
 
@@ -83,6 +94,12 @@ Insérez l'image ici (ordinateur)
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
+- HTML
+- CSS
+- JS
+- SOCKET.IO
+- Développeurs
+
 ### Production
 
 - Tâche : ...
@@ -91,6 +108,11 @@ Insérez l'image ici (ordinateur)
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
+- Responsives
+- PHP
+- WebRTC
+- Developpeurs
+
 ### Postproduction
 
 - Tâche : ...
@@ -98,6 +120,11 @@ Insérez l'image ici (ordinateur)
 - Tâche : ...
 - Intervenants : ...
 - Livrable de fin de phase : ...
+
+- Faire des tests (Feedbacks)
+- Corriger les beugs
+- Reviews
+- Utilisateurs/Admin
 
 ### Opération
 
@@ -112,23 +139,34 @@ Insérez l'image ici (ordinateur)
 - Risque 1 : ... (solution : ...)
 - Risque 2 : ... (solution : ...)
 
+- Manque Experts = Recruter avant lancement
+- Informations Personelles Perdus = Tout Encrypter 
+
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | ... | Publicités?
+| 2 | ... | Sponsors?
+| 3 | ... | Abonnements
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : ...  (pourquoi elle rejoint le public cible : ...)
+- Montrer des situations Reeles avec des Shorts/Reels pour que ce soit très relatable
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : ... Gagne du temps + Connexions + Gratuit
+- Ce qui le distingue de la concurrence : ... Droit Au But et Gratuit et Immédiat
+- Pourquoi il pourrait attirer des contributeurs : ... Tout le monde pourrait l'utiliser ainsi que les contributeurs eux-mêmes. Pouvoir régler plus de problèmes.
 
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : ... Certaines Images pour Le Plan Maquette (À quoi l'application pourrait ressembler)
+
+- https://news.animationdigitalnetwork.com/fr/2026/03/09/adn-lance-son-abonnement-starter-pour-regarder-des-anime-a-399-e/%20%20
+- https://blog.landot-avocats.net/2020/05/27/du-nouveau-sur-les-heures-complementaires-des-agents-territoriaux-a-temps-non-complets/%20
+- https://lh3.googleusercontent.com/nupo3HWMIUeuul9r2IBSfpBo568bL-STG9nA71dUuW97DnhAXFgm2WWjczhTFqRHQZRf5VA-_PmxIZaIAXhOUrzfr5unPjFuW9za=w1200%20
+- https://99designs-blog.imgix.net/blog/wp-content/uploads/2018/09/fiverr-2018.png?auto=format&q=60&fit=max&w=930%20
+- https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png%20
+- https://procomservices.com/wp-content/uploads/2025/06/Procom-SME-feature-Social-cards-2-1024x535.jpg.webp
